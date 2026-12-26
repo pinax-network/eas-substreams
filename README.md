@@ -4,8 +4,8 @@
 
 ```bash
 substreams build
-substreams auth
-substreams gui       			  # Get streaming!
+export SUBSTREAMS_API_KEY="your-api-key"  # Create one at https://app.pinax.network/keys
+substreams gui -e base.substreams.pinax.network:443  # Get streaming!
 ```
 
 
